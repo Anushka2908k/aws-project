@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AWS Project</title>
+</head>
+<body>
+    <h1>Welcome to My AWS DevOps Project</h1>
+    <p>Created by Anushka Kulkarni</p>
+    <p>This website is hosted on AWS EC2.</p>
+</body>
+</html>
