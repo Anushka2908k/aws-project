@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>aws project</title>
+</head>
+<body>
+
+    <h1>Welcome to Project</h1>
+    <h2>Hosted on Amazon Ec2</h2>
+    <h3>Aws service used</h3>
+
+    <ul>
+        <li>Amazon EC2</li>
+        <li>Amazon S3</li>
+        <li>IAM</li>
+    </ul>
+
+    <p>This project demonstrates deployment on aws</p>
+
+</body>
+</html>
